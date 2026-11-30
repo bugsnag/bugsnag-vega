@@ -37,13 +37,12 @@
     "verdaccio": "^7.1.2"
   },
   "overrides": {
-    "decode-uri-component": "^0.2.2",
     "axios": "^1.17.0",
     "nanoid": "3.3.12",
     "toml": "^5.0.1",
     "smol-toml": "^1.9.0",
     "handlebars": "4.7.10",
-    "fast-xml-parser": "4.5.5",
+    "fast-xml-parser": "^4.5.7",
     "tmp": "0.2.6",
     "tar": "^7.5.11",
     "sigstore": "^5.0.1",
@@ -61,6 +60,7 @@
     "postcss-selector-parser@^6": "^6.1.5",
     "fast-uri": "^3.1.9",
     "brace-expansion@^5": "^5.0.12",
+    "qs": "^6.16.1",
     "npm-packlist": "^11.3.2",
     "@npmcli/arborist": {
       "minimatch": "^11.0.1"
