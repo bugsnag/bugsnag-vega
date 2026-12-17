@@ -44,7 +44,7 @@
     "smol-toml": "^1.9.0",
     "handlebars": "4.7.10",
     "fast-xml-parser": "^4.5.7",
-    "tmp": "0.2.6",
+    "tmp": "^0.2.7",
     "tar": "^7.5.11",
     "sigstore": "^5.0.1",
     "js-yaml": "^4.1.1",
