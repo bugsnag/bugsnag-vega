@@ -27,14 +27,14 @@
   },
   "devDependencies": {
     "@react-native/eslint-config": "0.83.0",
-    "@types/jest": "^28.0.0",
+    "@types/jest": "^30.0.0",
     "@typescript-eslint/eslint-plugin": "^5.30.0",
-    "babel-jest": "^28.0.0",
+    "babel-jest": "^30.0.0",
     "eslint": "^8.12.0",
-    "jest": "^28.0.0",
+    "jest": "^30.0.0",
     "metro-react-native-babel-preset": "^0.76.5",
     "prettier": "^2.6.2",
-    "ts-jest": "^28.0.0",
+    "ts-jest": "^29.4.0",
     "typescript": "4.8.4"
   },
   "peerDependencies": {
@@ -63,7 +63,12 @@
     },
     "semver@^5": "^5.7.3",
     "semver@^6": "^6.3.2",
-    "semver@^7": "^7.8.6"
+    "semver@^7": "^7.8.6",
+    "glob": "^14.0.6",
+    "test-exclude": {
+      ".": "^7.0.2",
+      "minimatch": "^11.0.7"
+    }
   },
   "kepler": {
     "projectType": "turbomodule",
