@@ -69,12 +69,12 @@
     "terser": "^5.51.3",
     "cross-spawn@^6": "^6.0.7",
     "cross-spawn@^7": "^7.1.0",
-    "minimatch@>=11.0.0 <11.0.7": "^11.0.7",
+    "minimatch@^11": "^11.0.25",
     "@npmcli/arborist": {
-      "minimatch": "^11.0.7"
+      "minimatch": "^11.0.25"
     },
     "@typescript-eslint/typescript-estree": {
-      "minimatch": "^11.0.7"
+      "minimatch": "^11.0.25"
     },
     "@verdaccio/config": {
       "js-yaml": "^5.5.0"
@@ -85,7 +85,7 @@
     "glob": "^14.0.6",
     "test-exclude": {
       ".": "^7.0.2",
-      "minimatch": "^11.0.7"
+      "minimatch": "^11.0.25"
     }
   },
   "engines": {
